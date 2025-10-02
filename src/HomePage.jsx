@@ -13,6 +13,8 @@ const HomePage = () => {
         </nav>
       </header>
 
+      <h2>hello nice sir g </h2>
+
       {/* Hero Section */}
       <section className="text-center max-w-2xl">
         <h2 className="text-4xl font-bold text-gray-800 mb-4">Welcome to My React App 🚀</h2>
