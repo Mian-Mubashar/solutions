@@ -14,6 +14,7 @@ const HomePage = () => {
       </header>
 
       <h2>hello nice sir g </h2>
+      <h1>Good Job bhai Ali sab</h1>
 
       {/* Hero Section */}
       <section className="text-center max-w-2xl">
